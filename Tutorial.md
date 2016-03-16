@@ -1,11 +1,11 @@
 Welcome to the GoLang-With-Intellij wiki!
 
 
-## SETUP/INSTALL
+### SETUP/INSTALL
 
 Install Golang 
 Install Intellij
 
-## Import Plugins
+### Import Plugins
 
 
