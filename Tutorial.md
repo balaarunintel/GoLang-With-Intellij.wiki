@@ -1,9 +1,9 @@
 Welcome to the GoLang-With-Intellij wiki!
 
 
-# Setup
+## SETUP/INSTALL
 
 Install GOlang 
 Install Intellij
 
-# 
+## Improts
