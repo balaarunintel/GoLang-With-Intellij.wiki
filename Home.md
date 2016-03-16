@@ -1,1 +1,1 @@
-Welcome to the GoLang-With-Intellij wiki!
+https://rootpd.com/2016/02/04/setting-up-intellij-idea-for-your-first-golang-project/
